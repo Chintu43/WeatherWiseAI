@@ -71,8 +71,9 @@ function ChatBot({ weather, forecast, location, aqi }) {
       : null;
 
     try {
-      // 4. Send request to backend endpoint
-      const response = await fetch("/api/chat", {
+      // 4. Send request to backend endpoint (deployed or local via Vite proxy)
+      const apiBase = import.meta.env.VITE_API_URL || "";
+      const response = await fetch(`${apiBase}/api/chat`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
