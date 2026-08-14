@@ -1,0 +1,407 @@
+/* ===================================================
+                GLOBAL RESET
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    min-height:100vh;
+}
+
+body{
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.45)
+    ),
+    url("/background.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+}
+
+/* ===================================================
+                    HEADER
+=================================================== */
+
+header{
+
+    width:100%;
+
+    text-align:center;
+
+    padding:25px 0;
+
+}
+
+header h1{
+
+    font-size:38px;
+
+    font-weight:700;
+
+}
+
+header p{
+
+    opacity:.9;
+
+    margin-top:8px;
+
+}
+
+/* ===================================================
+                MENU BUTTON
+=================================================== */
+
+.menu-btn{
+
+    margin:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    transition:.3s;
+
+}
+
+.menu-btn:hover{
+
+    background:rgba(255,255,255,.25);
+
+    transform:translateY(-2px);
+
+}
+
+/* ===================================================
+                MAIN LAYOUT
+=================================================== */
+
+.dashboard-wrapper{
+
+    display:flex;
+
+    width:100%;
+
+    align-items:flex-start;
+
+    transition:.4s ease;
+
+}
+
+/* ===================================================
+                    SIDEBAR
+=================================================== */
+
+.side-panel{
+
+    width:0;
+
+    min-width:0;
+
+    overflow:hidden;
+
+    transition:width .4s ease;
+
+}
+
+/* Sidebar Open */
+
+.side-panel.open{
+
+    width:280px;
+
+    min-width:280px;
+
+    padding-left:20px;
+
+}
+
+/* ===================================================
+                WEATHER CONTENT
+=================================================== */
+
+.weather-section{
+
+    flex:1;
+
+    padding:20px;
+
+    transition:.4s ease;
+
+}
+/* ===================================================
+                    CARDS
+=================================================== */
+
+.current-weather-card,
+.chart-container,
+.highlights-container,
+.hourly-container,
+.forecast-container,
+.sun-card,
+.aqi-card,
+.chat-container{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:22px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+}
+
+.current-weather-card:hover,
+.chart-container:hover,
+.highlights-container:hover,
+.hourly-container:hover,
+.forecast-container:hover,
+.sun-card:hover,
+.aqi-card:hover,
+.chat-container:hover{
+
+    transform:translateY(-3px);
+
+    background:rgba(255,255,255,.16);
+
+}
+
+/* ===================================================
+                    GRID
+=================================================== */
+
+.grid-2{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.grid-3{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+.grid-4{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+/* ===================================================
+                    ANIMATION
+=================================================== */
+
+.fade{
+
+    animation:fade .4s ease;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===================================================
+                    FOOTER
+=================================================== */
+
+footer{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    text-align:center;
+
+    opacity:.8;
+
+}
+
+/* ===================================================
+                SCROLL BAR
+=================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:rgba(255,255,255,.35);
+
+    border-radius:20px;
+
+}
+
+/* ===================================================
+                RESPONSIVE
+=================================================== */
+
+@media(max-width:1200px){
+
+    .grid-4{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:900px){
+
+    .side-panel.open{
+
+        width:240px;
+
+        min-width:240px;
+
+    }
+
+    .grid-3{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .dashboard-wrapper{
+
+        flex-direction:column;
+
+    }
+
+    .side-panel{
+
+        width:100%;
+
+        min-width:100%;
+
+    }
+
+    .side-panel.open{
+
+        width:100%;
+
+        min-width:100%;
+
+        padding:15px;
+
+    }
+
+    .weather-section{
+
+        width:100%;
+
+        padding:15px;
+
+    }
+
+    .grid-2,
+    .grid-3,
+    .grid-4{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .menu-btn{
+
+        width:calc(100% - 40px);
+
+        justify-content:center;
+
+    }
+
+}

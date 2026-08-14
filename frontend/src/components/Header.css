@@ -1,0 +1,261 @@
+.main-header{
+
+
+    width:100%;
+
+
+    padding:20px 35px;
+
+
+
+    display:flex;
+
+
+
+    justify-content:space-between;
+
+
+
+    align-items:center;
+
+
+
+    background:
+
+
+    rgba(255,255,255,0.12);
+
+
+
+    backdrop-filter:blur(12px);
+
+
+
+    border-bottom:
+
+
+    1px solid rgba(255,255,255,0.2);
+
+
+
+}
+
+
+
+
+
+
+/* BRAND */
+
+
+.brand-section{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:15px;
+
+
+}
+
+
+
+.header-robot{
+
+
+    width:65px;
+
+
+    height:65px;
+
+
+    object-fit:contain;
+
+
+    animation:floatRobot 3s infinite ease-in-out;
+
+
+}
+
+
+
+
+@keyframes floatRobot{
+
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+
+
+.brand-text h1{
+
+
+    font-size:28px;
+
+
+    font-weight:800;
+
+
+}
+
+
+
+
+
+.brand-text p{
+
+
+    font-size:14px;
+
+
+    opacity:0.8;
+
+
+    margin-top:5px;
+
+
+}
+
+
+
+
+
+
+
+
+/* RIGHT SIDE */
+
+
+.header-info{
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:10px;
+
+
+    text-align:right;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+
+
+
+
+.ai-status{
+
+
+    background:
+
+
+    rgba(0,255,120,0.15);
+
+
+
+    padding:8px 15px;
+
+
+    border-radius:20px;
+
+
+
+}
+
+
+
+
+
+.status-dot{
+
+
+    margin-right:6px;
+
+
+}
+
+
+
+
+
+
+.date{
+
+
+    opacity:0.9;
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:900px){
+
+
+    .main-header{
+
+
+        flex-direction:column;
+
+
+        gap:15px;
+
+
+        text-align:center;
+
+
+    }
+
+
+
+    .header-info{
+
+
+        text-align:center;
+
+
+    }
+
+
+
+}
